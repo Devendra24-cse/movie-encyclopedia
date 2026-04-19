@@ -29,7 +29,7 @@ const apikey = "a5403f6d";
 searchBtn.addEventListener('click',()=> {
  
 
-    customUrl = "http://www.omdbapi.com/?t="+userInput.value +"&apikey="+ apikey;
+    customUrl = "https://www.omdbapi.com/?t="+userInput.value +"&apikey="+ apikey;
 
     fetch(customUrl)
     .then(Response => Response.json())
