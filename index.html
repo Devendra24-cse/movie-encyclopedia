@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">    
+            <div id="name">
+                <h1 id="title">DM<span>Db</span></h1>
+            </div>
+            <div class="main">
+                <div class="searchArea">
+                    <input type="text" name="" id="userInput">
+                    <button id="search-button"><img src="search.svg" alt="" width="40px" style="margin-top: 5px;"></button>
+                    <ul id="suggestionsList" class="suggestions-list"></ul>
+                </div>
+                <div class="movieWindow">
+                    <div id = "movieName">
+                        <h1 > <span id="moviename"  >Movie Name</span> <span id="movieyear">year</span></h1>
+                    </div> 
+                    <div style="display: flex; flex-direction: row;">
+                    <div class="moviePoster" ><img src="" alt="" id="moviePoster">
+                    </div>
+                    <div class="movieInfo" id="movieInfo">
+                        <p >Directed By:- <br> <span id="directorname"></span></p>
+                        <p >Cast:- <br><span id="cast"></span> </p>
+                        <p >genre:- <br> <span id="genre"></span></p>
+                        <p >IMDB rating:- <br> <span id="rating"></span></p>
+
+                    </div>                
+                    </div>
+                    <div id="movieSummary">
+                        <h2>Plot :- <span id="movieplot"></span></h2>
+                    </div>
+
+                
+                </div>
+            </div>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
