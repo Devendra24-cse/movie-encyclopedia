@@ -57,7 +57,7 @@ userInput.addEventListener('input',()=>{
         }
 
 
-        customUrl = "http://www.omdbapi.com/?s="+userInput.value +"&apikey="+ apikey;
+        customUrl = "https://www.omdbapi.com/?s="+userInput.value +"&apikey="+ apikey;
         fetch(customUrl)
         .then(Response => Response.json())
         .then(data =>{
